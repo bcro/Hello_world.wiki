@@ -1,3 +1,3 @@
-[fred](:fred)
+[fred](bcro:fred)
 
 {{:Fred}}
