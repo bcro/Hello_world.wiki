@@ -1,0 +1,3 @@
+[fred](:fred)
+
+{{:Fred}}
