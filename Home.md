@@ -5,7 +5,7 @@
 
 {{https://www.mediawiki.org/wiki/Manual:FAQ}}
 
-{{:fred}}
+<fred>
 
 .An example table
 [width="40%",frame="topbot",options="header,footer"]
