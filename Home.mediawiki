@@ -6,3 +6,13 @@
 {{https://www.mediawiki.org/wiki/Manual:FAQ}}
 
 {{GitHub|https://github.com/RDFLib/rdflib/blob/master/rdflib/compare.py}}
+
+.An example table
+[width="40%",frame="topbot",options="header,footer"]
+|======================
+|Column 1 |Column 2
+|1        |Item 1
+|2        |Item 2
+|3        |Item 3
+|6        |Three items
+|======================
