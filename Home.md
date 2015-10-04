@@ -3,8 +3,7 @@
 
 [bcro:fred]
 
-{{https://www.mediawiki.org/wiki/Manual:FAQ}}
-
+{{https://www.mediawiki.org/wiki/Manual:FAQ}}[freddd](:fred)
 <fred>
 
 .An example table
