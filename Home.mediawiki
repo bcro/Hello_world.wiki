@@ -3,4 +3,4 @@
 
 [https://github.com/bcro/Hello_world/wiki/Template:Transclusion_demo]
 
-{{https://github.com/bcro/Hello_world/wiki/Template:Transclusion_demo}}
+{{https://www.mediawiki.org/wiki/Manual:FAQ}}
