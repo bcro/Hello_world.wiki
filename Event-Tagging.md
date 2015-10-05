@@ -80,7 +80,7 @@ Allows another service boundary consumer (internal to LIC) to obtain Animal Grou
 Service Boundary | Component | Notes
 -----------------|-----------|---
 Animal Group Identity | GroupIdentifiersMap | Getting Region and Herd code for a herd given its AnimalGroupBPNumber
-Animal Identity | IdentityComponent | Getting AnimalGroupBPNumber for an animal based on AnimalKey. Getting animal identity information for UI display purposes (EID, BirthID, Management Number)
+Animal Identity | IdentityComponent | <a name="amimal"></a>Getting AnimalGroupBPNumber for an animal based on AnimalKey. Getting animal identity information for UI display purposes (EID, BirthID, Management Number)
 MINDA Web | Core, and Assets |
 
 ### Depending on Animal Group Membership
