@@ -87,7 +87,7 @@ MINDA Web | Core, and Assets |
 Service Boundary | Component | Notes
 -----------------|-----------|-------
 Protrack 2G | Get Data Methods| Shed requests updates to an animals Animal Group Membership data on initial load or after a Herd Test
-MINDA Lookup App | Get Data Methods| ITOps.Mobile requests an animals Animal Group Membership to upload to the Lookup App on request
+MINDA Lookup App | <a name="animal2"></a>Get Data Methods| ITOps.Mobile requests an animals Animal Group Membership to upload to the Lookup App on request
 All MINDA Events [EPS] (https://github.com/lic-nz/sb-EventProcessing/wiki) |  All events validated to determine that the animal was in the herd on the date of the event. On membership change this event will trigger the re-validation of any events pending in the Holding Pen for an animal
 ITops Herd Testing | Web API Get method | Uses FindAnimalKeysInAnimalGroup method
 <br>
